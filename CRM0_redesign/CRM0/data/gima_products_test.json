@@ -1,0 +1,69 @@
+[
+  {
+    "ref": "35134",
+    "nom": "MONITEUR PATIENT MULTIPARAMÈTRES PC-3000",
+    "categorie": "",
+    "prix": 0,
+    "stock": 0,
+    "seuil": 5,
+    "ean": "8023279351347",
+    "unite": "1 pc.",
+    "type": "Produit médical",
+    "classe": "II B",
+    "cnd": "Z1203020201",
+    "gmdn": "33586",
+    "rdm": "1316206",
+    "description": "Moniteur multiparamètres PC-3000: | - écran couleur TFT haute résolution 7’’, 5 canaux de tracé | - paramètres standards: ECG, RESP, SpO2, NIBP, 2-TEMP, PR; analyse des arythmies et analyse du segment ST | - jusqu’à 800 groupes de données de paramètres & 24 heures de sauvegarde et rappel de tracés ECG | - 480 heures de tendances graphiques et tabulaires pour tous les paramètres | - affichage simultané de courbes ECG sur 7 canaux | - protection contre les interférences des défibrillateurs, couteaux électro-chirurgicaux | - mode de mesure adulte/pédiatrique | - alarmes sonores et visuelles; capacité de réseautage",
+    "specs": "Surveillance NIBP | • Mode de mesure: Mesure automatique par méthode d’oscillation | • Temps de gonflage du brassard: <10 secondes (brassard adulte typique) | • Pression de gonflage initiale du brassard: Mode adulte: <180mmHg Mode enfant: <120mmHg | • Limite de protection de surpression: Mode adulte: 300mmHg Mode enfant: 240 mmHg | Plage de mesure | • Pression systolique: Adulte: 40-225 mmHg Enfant: 40-200 mmHg | • Pression diastolique: Adulte: 20-215 mmHg Enfant: 20-165 mmHg | • Pression artérielle moyenne: Adulte: 10-195 mmHg Enfant: 10-150 mmHg | • Précision des mesures: Systolique ±10% Diastolique ±10% MAP: ±10% | • Mode de mesure: Manuel, Auto, STAT | • Mesure automatique: 1~240min | • Intervalles: Tolérance d’intervalle: <10s | Surveillance TEMP | • Plage de mesure, précision: 25.0°C~45.0°C, ±0.2°C | Surveillance SpO2 & pouls | • Transducteur: LED à longueur d’onde double | • Plage de mesure SpO2: 35%~100% | • Capacité de perfusion faible: 0.4%~5% | • Précision de l’affichage de SpO2: 70%~100% ±3% | • Plage de mesure du pouls: 30bpm~250bpm | • Précision de la mesure du pouls: ±2bpm | Surveillance ECG | • Plage de fréquence cardiaque: ±0,4mVp~±5mVp | • Gamme d’affichage de fréquence cardiaque: 20bpm~250bpm | • Précision de l’affichage*: ±1% or ± 2 bpm, selon la valeur la plus élevée | • Temps de déclenchement de l’alarme de fréquence cardiaque: =10s | • Sélection de la sensibilité: Auto, ×1/2, ×1, ×2, ×4 tolérance: =5% | • Vitesse de balayage: 12.5 mm/s, 25mm/s, 50mm/s tolérance: =10% | • Niveau de bruit ECG: =30µVP-P | • Boucle de courant d’entrée ECG: =0.1µA | • Impédance d’entrée: =5MO | • Taux de rejection du mode commun: =89dB | • Constante de temps: Mode surveillance: =0.3 s | • Mode diagnostique: =3.2 s | • Réponse en fréquence: Mode surveillance: 0,5Hz~25Hz | • Mode diagnostique: 0.05Hz~75Hz | Surveillance RESP | • Plage de surveillance, précision: 0rpm~120rpm, ±5% ou 2rpm, selon la valeur la plus élevée | • Plage d’alarme RESP: 0bpm~100bpm | • Tolérance de l’alarme: ±10% | Autres spécifications techniques | • Alimentation: 100~250Vac, 50/60Hz | • Consommation d’énergie: <80 VA | • Mode d’affichage: écran LCD couleur 7 pouces TFT | • Mode d’alarme: alarme visuelle et auditive | • Port réseau: série LCD / port NET",
+    "accessoires": "• 1 câble ECG | • 1 sonde SpO2 | • 1 adaptateur CA | • 1 batterie Li-ion | • 1 brassard NIBP | • Capteur de température de surface corporelle | • Câble d’alimentation | • 10 électrodes jetables | • Manuel d’utilisation",
+    "photo": "https://www.gimaitaly.com/images/icons/linkedin.png",
+    "galerie": [
+      "https://www.gimaitaly.com/images/icons/linkedin.png",
+      "https://www.gimaitaly.com/images/icons/1036.gif",
+      "https://www.gimaitaly.com/images/prodotti/thumb/35134_a.jpg",
+      "https://www.gimaitaly.com/images/logo/1040/logo.jpg",
+      "https://www.gimaitaly.com/images/icons/iso.svg",
+      "https://www.gimaitaly.com/images/prodotti/thumb/35134_d.jpg",
+      "https://www.gimaitaly.com/images/logo/1036/logo100.jpg",
+      "https://www.gimaitaly.com/images/icons/instagram.png",
+      "https://www.gimaitaly.com/images/logo/logo-gima_footer.png",
+      "https://www.gimaitaly.com/images/icons/declarationofconformity.svg",
+      "https://www.gimaitaly.com/images/prodotti/big/35134.jpg",
+      "https://www.gimaitaly.com/images/icons/data-sheet-256x256.png",
+      "https://www.gimaitaly.com/images/icons/1033.gif",
+      "https://www.gimaitaly.com/images/icons/operatormanual.svg",
+      "https://www.gimaitaly.com/images/prodotti/medium/35134.jpg",
+      "https://www.gimaitaly.com/images/icons/boxlabel.svg",
+      "https://www.gimaitaly.com/images/icons/twitter.png",
+      "https://www.gimaitaly.com/images/prodotti/thumb/35134_b.jpg",
+      "https://www.gimaitaly.com/images/icons/catalogopdf.svg",
+      "https://www.gimaitaly.com/images/icons/facebook.png",
+      "https://www.gimaitaly.com/images/prodotti/thumb/35134_e.jpg",
+      "https://www.gimaitaly.com/images/icons/CE.svg",
+      "https://www.gimaitaly.com/images/prodotti/thumb/35134_c.jpg",
+      "https://www.gimaitaly.com/images/icons/image.svg",
+      "https://www.gimaitaly.com/images/icons/youtube.png",
+      "https://www.gimaitaly.com/images/icons/1040.gif",
+      "https://www.gimaitaly.com/images/icons/pinterest.png"
+    ],
+    "documents": [
+      {
+        "name": "PDF Catalogue",
+        "url": "https://www.gimaitaly.com/Istituzionale/CatalogoPDF"
+      },
+      {
+        "name": "Data sheet",
+        "url": "https://www.gimaitaly.com/Prodotti/ecg-moniteurs-et-ultrasons-58/moniteurs-de-signes-vitaux-et-accessoires-610/moniteur-patient-multiparametres-pc-3000-35134"
+      },
+      {
+        "name": "Download image",
+        "url": "https://www.gimaitaly.com/images/prodotti/big/35134.jpg"
+      },
+      {
+        "name": "Page Catalogue",
+        "url": "https://www.gimaitaly.com/Download/157759/35134"
+      }
+    ],
+    "source_url": "https://www.gimaitaly.com/Prodotti/ecg-moniteurs-et-ultrasons-58/moniteurs-de-signes-vitaux-et-accessoires-610/moniteur-patient-multiparametres-pc-3000-35134"
+  }
+]
